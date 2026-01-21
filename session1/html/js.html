@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Dev Session: CSS & JS</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <style>
+        .internal-box {
+            background-color: #e0e0e0;
+            padding: 15px;
+            margin-top: 20px;
+            border-left: 5px solid #333;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Introduction to CSS & JS</h1>
+        <p>This page demonstrates how to style elements and add interactivity.</p>
+        
+        <div class="internal-box">
+            <p>This box is styled using <strong>Internal CSS</strong>.</p>
+        </div>
+
+        <button id="changeColorBtn" class="main-button">Click to Change Theme</button>
+        <p id="statusText">Waiting for action...</p>
+    </div>
+
+    <script>
+        console.log("Internal JavaScript is running!");
+        // Example of a local variable
+        const pageTitle = "Student Session";
+    </script>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

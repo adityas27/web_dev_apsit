@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Forms</title>
+</head>
+<body>
+
+    <h3>Contact Us</h3>
+    <form action="/submit-form" method="POST">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="user_name" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="user_email" required><br><br>
+
+        <p>Preferred Contact Method:</p>
+        <input type="radio" id="email_contact" name="contact_method" value="email">
+        <label for="email_contact">Email</label><br>
+        <input type="radio" id="phone_contact" name="contact_method" value="phone">
+        <label for="phone_contact">Phone</label><br><br>
+
+        <p>Interests:</p>
+        <input type="checkbox" id="interest1" name="interests" value="html">
+        <label for="interest1">HTML</label><br>
+        <input type="checkbox" id="interest2" name="interests" value="css">
+        <label for="interest2">CSS</label><br>
+        <input type="checkbox" id="interest3" name="interests" value="js">
+        <label for="interest3">JavaScript</label><br><br>
+
+        <label for="country">Country:</label><br>
+        <select id="country" name="user_country">
+            <option value="usa">United States</option>
+            <option value="canada">Canada</option>
+            <option value="uk">United Kingdom</option>
+        </select><br><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="user_message" rows="5" cols="30"></textarea><br><br>
+
+        <button type="submit">Send Message</button>
+    </form>
+
+</body>
+</html>
