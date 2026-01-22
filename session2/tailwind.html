@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Session 2 — Tailwind Landing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-slate-50 text-slate-900">
+    <nav class="bg-white shadow-sm">
+        <div class="max-w-4xl mx-auto px-4 py-4 flex items-center justify-between">
+            <h1 class="text-xl font-semibold">Session 2 — Tailwind</h1>
+            <a href="../session1/html/topic_1.html" class="text-sm text-sky-600">Session 1 files</a>
+        </div>
+    </nav>
+
+    <main class="max-w-4xl mx-auto px-4 py-12">
+        <header class="mb-10">
+            <h2 class="text-3xl font-bold mb-2">Rebuilt Landing (Tailwind + ES6)</h2>
+            <p class="text-slate-600">This page renders content from JavaScript arrays using modern ES6 features.</p>
+        </header>
+
+        <section id="hero" class="bg-white rounded-lg p-6 shadow-sm mb-8">
+            <div class="flex items-center gap-4">
+                <div class="w-16 h-16 bg-sky-100 text-sky-700 rounded-full flex items-center justify-center font-bold">
+                    AJ</div>
+                <div>
+                    <h3 class="text-xl font-semibold">John Doe — Frontend Developer</h3>
+                    <p class="text-slate-600">Learning utility-first styling and the React mindset with arrays.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="mb-8">
+            <h4 class="text-lg font-medium mb-4">Skills</h4>
+            <div id="skills-list" class="grid grid-cols-2 sm:grid-cols-4 gap-3"></div>
+            <div class="flex gap-2 mb-4">
+                <input type="text" id="skill-input" placeholder="Add a skill..." class="border p-2 rounded flex-1">
+                <button id="add-skill" class="bg-sky-600 text-white px-4 py-2 rounded">Add</button>
+            </div>
+        </section>
+
+        <section id="projects" class="mb-8">
+            <h4 class="text-lg font-medium mb-4">Projects (rendered from an array)</h4>
+            <div id="projects-list" class="grid gap-4 md:grid-cols-2"></div>
+        </section>
+
+        <section class="text-sm text-slate-600">
+            <p>Open the browser console to see small code demos (arrow functions, template literals, .map, .filter).</p>
+        </section>
+    </main>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>

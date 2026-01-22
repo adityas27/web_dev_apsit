@@ -21,6 +21,8 @@
         Template Literals: `User: ${name}`
 
         Array Methods: .map() and .filter() (Critical for rendering lists).
+    
+    Setting up React App and re implementing it in ReactJS
 
     Goal: Re-build the Session 1 landing page using Tailwind and dynamic JS arrays.
 
